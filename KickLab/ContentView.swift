@@ -2,20 +2,17 @@
 //  ContentView.swift
 //  KickLab
 //
-//  Created by anant madhok on 06/11/25.
+//  Main content view - Home screen
 //
 
 import SwiftUI
 
 struct ContentView: View {
+    @State private var selectedBallType: BallType = .auto
+    @State private var autoDetect: Bool = true
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        HomeView(selectedBallType: $selectedBallType, autoDetect: $autoDetect)
     }
 }
 

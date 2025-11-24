@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct KickLabApp: App {
+    init() {}
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .preferredColorScheme(.dark)
         }
     }
 }
