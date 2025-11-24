@@ -4,6 +4,8 @@
 //
 //  Live analyzer screen with camera preview and HUD
 //
+//  Copyright (c) 2025 Anant Madhok. All rights reserved.
+//
 
 import SwiftUI
 import AVFoundation

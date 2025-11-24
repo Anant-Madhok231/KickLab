@@ -4,6 +4,8 @@
 //
 //  Speed, spin, and curve calculations
 //
+//  Copyright (c) 2025 Anant Madhok. All rights reserved.
+//
 
 import Foundation
 import CoreGraphics

@@ -4,6 +4,8 @@
 //
 //  Advanced ball detection and tracking with optical flow and motion compensation
 //
+//  Copyright (c) 2025 Anant Madhok. All rights reserved.
+//
 
 import Vision
 import CoreImage

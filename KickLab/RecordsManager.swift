@@ -4,6 +4,8 @@
 //
 //  Manages storage and retrieval of saved records
 //
+//  Copyright (c) 2025 Anant Madhok. All rights reserved.
+//
 
 import Foundation
 import Combine

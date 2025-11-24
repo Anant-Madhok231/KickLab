@@ -4,6 +4,8 @@
 //
 //  Calibration UI for distance setup
 //
+//  Copyright (c) 2025 Anant Madhok. All rights reserved.
+//
 
 import SwiftUI
 

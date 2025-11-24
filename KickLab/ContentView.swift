@@ -4,6 +4,8 @@
 //
 //  Main content view - Home screen
 //
+//  Copyright (c) 2025 Anant Madhok. All rights reserved.
+//
 
 import SwiftUI
 

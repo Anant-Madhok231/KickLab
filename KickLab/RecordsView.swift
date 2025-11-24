@@ -4,6 +4,8 @@
 //
 //  View to display saved records
 //
+//  Copyright (c) 2025 Anant Madhok. All rights reserved.
+//
 
 import SwiftUI
 

@@ -4,6 +4,8 @@
 //
 //  CoreMotion manager for accelerometer and gyroscope at 120Hz
 //
+//  Copyright (c) 2025 Anant Madhok. All rights reserved.
+//
 
 import CoreMotion
 import Combine

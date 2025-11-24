@@ -4,6 +4,8 @@
 //
 //  High FPS camera capture using AVFoundation
 //
+//  Copyright (c) 2025 Anant Madhok. All rights reserved.
+//
 
 import AVFoundation
 import UIKit

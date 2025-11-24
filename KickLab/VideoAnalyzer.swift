@@ -4,6 +4,8 @@
 //
 //  Analyzes recorded video to track ball and calculate speed/RPM
 //
+//  Copyright (c) 2025 Anant Madhok. All rights reserved.
+//
 
 import AVFoundation
 import Vision

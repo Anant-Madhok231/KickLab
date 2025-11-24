@@ -4,6 +4,8 @@
 //
 //  Visual calibration with on-screen measurement tool
 //
+//  Copyright (c) 2025 Anant Madhok. All rights reserved.
+//
 
 import SwiftUI
 

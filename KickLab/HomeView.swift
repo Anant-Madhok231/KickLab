@@ -4,6 +4,8 @@
 //
 //  Home screen with ball type selection
 //
+//  Copyright (c) 2025 Anant Madhok. All rights reserved.
+//
 
 import SwiftUI
 
