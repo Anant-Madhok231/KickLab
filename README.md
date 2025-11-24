@@ -13,11 +13,14 @@ A professional iOS app for analyzing ball speed, spin rate (RPM), and trajectory
 
 ## Copyright
 
-Copyright (c) 2025 Anant Madhok. All rights reserved.
+Copyright (c) 2025 Anant Madhok. All Rights Reserved.
 
-This software is protected by copyright law. Unauthorized copying, distribution, or use of this software, via any medium, is strictly prohibited without the express written permission of the copyright owner.
+This software is proprietary and confidential. Unauthorized copying, distribution, 
+modification, or use of this software, via any medium, is strictly prohibited 
+without the express written permission of the copyright owner.
 
 ## License
 
+This software is protected by copyright law. All rights reserved. 
 See [LICENSE](LICENSE) file for details.
 
